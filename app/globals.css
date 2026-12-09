@@ -1,26 +1,72 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #FAF7F2;
+  --foreground: #2C221E;
+  --surface: #F3EDE2;
+  --surface-elevated: #FFFDF9;
+  --matcha: #6B8E78;
+  --matcha-deep: #4F705B;
+  --gold: #C5A059;
+  --gold-deep: #9F7C38;
+  --cocoa-muted: #6E5D55;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-cream: #FAF7F2;
+  --color-sand: #F3EDE2;
+  --color-espresso: #2C221E;
+  --color-cocoa: #6E5D55;
+  --color-matcha: #6B8E78;
+  --color-matcha-deep: #4F705B;
+  --color-gold: #C5A059;
+  --color-gold-deep: #9F7C38;
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-playfair), ui-serif, Georgia, serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
+  background-color: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  background-image:
+    radial-gradient(circle at 12% 10%, rgba(197, 160, 89, 0.08) 0%, transparent 40%),
+    radial-gradient(circle at 88% 22%, rgba(107, 142, 120, 0.09) 0%, transparent 42%),
+    radial-gradient(circle at 50% 85%, rgba(197, 160, 89, 0.06) 0%, transparent 48%);
+}
+
+::selection {
+  background-color: rgba(197, 160, 89, 0.28);
+  color: #2C221E;
+}
+
+/* Luxury subtle scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FAF7F2;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(107, 142, 120, 0.35);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(197, 160, 89, 0.65);
+}
+
+.editorial-card {
+  background: linear-gradient(160deg, rgba(255, 253, 249, 0.92), rgba(243, 237, 226, 0.72));
+  border: 1px solid rgba(44, 34, 30, 0.09);
+  box-shadow: 0 20px 50px -24px rgba(44, 34, 30, 0.14);
 }
